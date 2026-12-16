@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oxc-project/oxc/main/npm/oxlint/configuration_schema.json",
+  "plugins": ["react", "jsx-a11y"],
+  "rules": {
+    "no-unused-vars": "warn",
+    "no-undef": "error"
+  },
+  "ignorePatterns": ["dist", "node_modules"]
+}
